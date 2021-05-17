@@ -11,7 +11,8 @@
 3. Creation a dog profile (description)
 4. Events page (description)
 5. Places page (is up for discussion)
-6. Profile page (description) 
+6. Profile page (description)
+6.1 Settings options 
 
 ## StyleGuide 
 
